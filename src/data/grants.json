@@ -1,0 +1,259 @@
+{
+    "grants": [
+        {
+            "id": "grant-001",
+            "title": "청년 월세 지원",
+            "category": "주거",
+            "target": "만 19~34세 무주택 청년",
+            "amount": "월 최대 20만원 (12개월)",
+            "endDate": "2026-03-12",
+            "originalUrl": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/146800000230",
+            "description": "월세로 거주하는 청년에게 매월 최대 20만원의 월세를 지원합니다. 중위소득 60% 이하 무주택 청년이라면 누구나 신청 가능합니다.",
+            "shortDescription": "이거 신청하면 월세 20만원 아껴요! 💰",
+            "requirements": {
+                "incomeLimit": 200,
+                "ageRange": [
+                    19,
+                    34
+                ],
+                "housingType": [
+                    "월세"
+                ],
+                "maritalStatus": [
+                    "미혼",
+                    "기혼",
+                    "한부모",
+                    "이혼"
+                ]
+            },
+            "documents": [
+                "주민등록등본",
+                "소득금액증명원",
+                "임대차계약서",
+                "월세 이체내역"
+            ],
+            "tags": [
+                "월세지원",
+                "청년",
+                "주거"
+            ]
+        },
+        {
+            "id": "grant-002",
+            "title": "여성 창업 지원금",
+            "category": "창업",
+            "target": "예비 여성 창업자",
+            "amount": "최대 3,000만원",
+            "endDate": "2026-03-27",
+            "originalUrl": "https://www.wbiz.or.kr/",
+            "description": "창업을 준비하는 여성에게 사업화 자금, 교육, 멘토링을 지원합니다. 창업 3년 이내 여성 대표도 신청 가능합니다.",
+            "shortDescription": "내 사업 시작하고 싶다면? 최대 3천만원 지원! 🚀",
+            "requirements": {
+                "ageRange": [
+                    19,
+                    39
+                ],
+                "employmentStatus": [
+                    "미취업",
+                    "프리랜서",
+                    "자영업"
+                ],
+                "maritalStatus": [
+                    "미혼",
+                    "기혼",
+                    "한부모",
+                    "이혼"
+                ]
+            },
+            "documents": [
+                "사업계획서",
+                "주민등록등본",
+                "졸업증명서",
+                "소득금액증명원"
+            ],
+            "tags": [
+                "창업",
+                "여성",
+                "사업자금"
+            ]
+        },
+        {
+            "id": "grant-003",
+            "title": "국민취업지원제도",
+            "category": "일자리",
+            "target": "만 15~69세 구직자",
+            "amount": "월 50만원 (6개월)",
+            "endDate": "2026-03-04",
+            "originalUrl": "https://www.kua.go.kr/",
+            "description": "취업을 준비하는 분들에게 구직촉진수당 월 50만원과 취업지원서비스를 함께 제공합니다.",
+            "shortDescription": "취업 준비하면서 월 50만원 받을 수 있어요! 💼",
+            "requirements": {
+                "incomeLimit": 250,
+                "ageRange": [
+                    15,
+                    69
+                ],
+                "employmentStatus": [
+                    "미취업"
+                ],
+                "maritalStatus": [
+                    "미혼",
+                    "기혼",
+                    "한부모",
+                    "이혼"
+                ]
+            },
+            "documents": [
+                "주민등록등본",
+                "소득금액증명원",
+                "구직활동 증빙"
+            ],
+            "tags": [
+                "일자리",
+                "구직",
+                "취업"
+            ]
+        },
+        {
+            "id": "grant-004",
+            "title": "자기계발 바우처",
+            "category": "자기계발",
+            "target": "만 19~34세 청년",
+            "amount": "최대 35만원",
+            "endDate": "2026-03-19",
+            "originalUrl": "https://www.youthcenter.go.kr/",
+            "description": "자격증 취득, 어학 수강, 직무역량 개발 등 자기계발 활동에 사용할 수 있는 바우처를 지급합니다.",
+            "shortDescription": "자격증, 어학 공부? 35만원 바우처로 해결! 📚",
+            "requirements": {
+                "incomeLimit": 300,
+                "ageRange": [
+                    19,
+                    34
+                ],
+                "maritalStatus": [
+                    "미혼",
+                    "기혼",
+                    "한부모",
+                    "이혼"
+                ]
+            },
+            "documents": [
+                "주민등록등본",
+                "소득금액증명원",
+                "수강 등록 확인서"
+            ],
+            "tags": [
+                "자기계발",
+                "교육",
+                "바우처"
+            ]
+        },
+        {
+            "id": "grant-005",
+            "title": "육아휴직 급여 지원",
+            "category": "육아",
+            "target": "만 8세 이하 자녀를 둔 근로자",
+            "amount": "월 최대 150만원",
+            "endDate": "2026-04-10",
+            "originalUrl": "https://www.ei.go.kr/",
+            "description": "만 8세 이하 자녀 양육을 위해 휴직하는 근로자에게 통상임금의 80%를 지원합니다.",
+            "shortDescription": "아이 키우면서 월 150만원까지 받을 수 있어요! 👶",
+            "requirements": {
+                "ageRange": [
+                    19,
+                    49
+                ],
+                "hasChildren": true,
+                "employmentStatus": [
+                    "취업"
+                ],
+                "maritalStatus": [
+                    "기혼",
+                    "한부모"
+                ]
+            },
+            "documents": [
+                "주민등록등본",
+                "가족관계증명서",
+                "재직증명서",
+                "육아휴직 확인서"
+            ],
+            "tags": [
+                "육아",
+                "휴직",
+                "근로자"
+            ]
+        },
+        {
+            "id": "grant-006",
+            "title": "청년 마음건강 지원",
+            "category": "건강",
+            "target": "만 19~34세 청년",
+            "amount": "최대 50만원 (상담비)",
+            "endDate": "2026-03-31",
+            "originalUrl": "https://www.mentalhealth.or.kr/",
+            "description": "심리상담이 필요한 청년에게 전문 심리상담 비용을 지원합니다. 1회 5만원씩 최대 10회.",
+            "shortDescription": "요즘 마음이 힘들다면, 상담비 50만원 지원받아요 🌸",
+            "requirements": {
+                "incomeLimit": 300,
+                "ageRange": [
+                    19,
+                    34
+                ],
+                "maritalStatus": [
+                    "미혼",
+                    "기혼",
+                    "한부모",
+                    "이혼"
+                ]
+            },
+            "documents": [
+                "주민등록등본",
+                "소득금액증명원"
+            ],
+            "tags": [
+                "건강",
+                "상담",
+                "멘탈케어"
+            ]
+        },
+        {
+            "id": "grant-007",
+            "title": "디지털 역량 교육 지원",
+            "category": "교육",
+            "target": "만 18~39세 청년",
+            "amount": "전액 무료 (교육비)",
+            "endDate": "2026-04-15",
+            "originalUrl": "https://www.hrd.go.kr/",
+            "description": "AI, 데이터분석, UX디자인 등 디지털 직무 교육을 전액 무료로 수강할 수 있습니다. 수료 후 취업 연계도 지원해요.",
+            "shortDescription": "AI, 코딩 배우고 싶다면? 교육비 전액 무료! 💻",
+            "requirements": {
+                "ageRange": [
+                    18,
+                    39
+                ],
+                "employmentStatus": [
+                    "미취업",
+                    "프리랜서",
+                    "학생"
+                ],
+                "maritalStatus": [
+                    "미혼",
+                    "기혼",
+                    "한부모",
+                    "이혼"
+                ]
+            },
+            "documents": [
+                "주민등록등본",
+                "최종학력 증명서",
+                "구직활동 증빙"
+            ],
+            "tags": [
+                "교육",
+                "디지털",
+                "취업연계"
+            ]
+        }
+    ]
+}
